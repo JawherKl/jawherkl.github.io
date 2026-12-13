@@ -15,7 +15,6 @@
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
     "@fortawesome/react-fontawesome": "^0.2.2",
-    "emailjs-com": "^3.2.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-icons": "^5.4.0",
